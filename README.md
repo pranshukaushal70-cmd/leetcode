@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0039-combination-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
 | [0041-first-missing-positive](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0041-first-missing-positive/) | Hard |
+| [0046-permutations](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0054-spiral-matrix/) | Medium |
@@ -725,6 +726,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
+| [0046-permutations](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0046-permutations/) | Medium |
 | [0077-combinations](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0090-subsets-ii/) | Medium |
