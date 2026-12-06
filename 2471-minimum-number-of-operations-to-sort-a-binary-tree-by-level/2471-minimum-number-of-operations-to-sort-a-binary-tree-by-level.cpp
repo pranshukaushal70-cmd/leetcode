@@ -35,18 +35,13 @@ public:
                 v.push_back({level[i], i});
             }
             sort(v.begin(), v.end());
-            vector<bool> vis(n, false);
-            for (int i = 0; i < n; i++) {
-                if (vis[i] || v[i].second == i)
-                    continue;
-                int cycle = 0;
-                int j = i;
-                while (!vis[j]) {
-                    vis[j] = true;
-                    j = v[j].second;
-                    cycle++;
+            for(int i=0; i<n; i++){
+                if(v[i].second==i) continue;
+                else{
+                    ++swaps;
+                    swap(v[i], v[v[i].second]);
+                    --i;
                 }
-                swaps += cycle - 1;
             }
         }
         return swaps;
