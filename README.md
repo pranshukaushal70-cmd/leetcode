@@ -107,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2452-words-within-two-edits-of-dictionary](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2482-difference-between-ones-and-zeros-in-row-and-column/) | Medium |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
+| [2530-maximal-score-after-applying-k-operations](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2530-maximal-score-after-applying-k-operations/) | Medium |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2558-take-gifts-from-the-richest-pile/) | Easy |
 | [2594-minimum-time-to-repair-cars](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2594-minimum-time-to-repair-cars/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -736,6 +737,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
+| [2530-maximal-score-after-applying-k-operations](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2530-maximal-score-after-applying-k-operations/) | Medium |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2558-take-gifts-from-the-richest-pile/) | Easy |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
@@ -773,6 +775,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1962-remove-stones-to-minimize-the-total](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
+| [2530-maximal-score-after-applying-k-operations](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2530-maximal-score-after-applying-k-operations/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
