@@ -102,6 +102,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2101-detonate-the-maximum-bombs](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2208-minimum-operations-to-halve-array-sum/) | Medium |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2210-count-hills-and-valleys-in-an-array/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2319-check-if-matrix-is-x-matrix/) | Easy |
@@ -740,6 +741,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2208-minimum-operations-to-halve-array-sum/) | Medium |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2530-maximal-score-after-applying-k-operations/) | Medium |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2558-take-gifts-from-the-richest-pile/) | Easy |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -779,6 +781,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1962-remove-stones-to-minimize-the-total](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2208-minimum-operations-to-halve-array-sum/) | Medium |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/2530-maximal-score-after-applying-k-operations/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 ## Backtracking
