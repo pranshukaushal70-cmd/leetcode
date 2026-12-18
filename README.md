@@ -61,6 +61,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0455-assign-cookies](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0455-assign-cookies/) | Easy |
 | [0463-island-perimeter](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0463-island-perimeter/) | Easy |
 | [0486-predict-the-winner](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0486-predict-the-winner/) | Medium |
+| [0494-target-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0494-target-sum/) | Medium |
 | [0503-next-greater-element-ii](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0506-relative-ranks](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0506-relative-ranks/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0523-continuous-subarray-sum/) | Medium |
@@ -231,6 +232,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0337-house-robber-iii](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0337-house-robber-iii/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0486-predict-the-winner](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0486-predict-the-winner/) | Medium |
+| [0494-target-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0494-target-sum/) | Medium |
 | [0509-fibonacci-number](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0509-fibonacci-number/) | Easy |
 | [0542-01-matrix](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0542-01-matrix/) | Medium |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
@@ -857,6 +859,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0131-palindrome-partitioning](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0216-combination-sum-iii/) | Medium |
 | [0282-expression-add-operators](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0282-expression-add-operators/) | Hard |
+| [0494-target-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0494-target-sum/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1038,11 +1041,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0322-coin-change](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0494-target-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0494-target-sum/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1049-last-stone-weight-ii/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0494-target-sum](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/0494-target-sum/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1049-last-stone-weight-ii/) | Medium |
 ## Complete Knapsack
 | Problem Name | Difficulty |
