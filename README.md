@@ -256,6 +256,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1143-longest-common-subsequence](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1289-minimum-falling-path-sum-ii](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1289-minimum-falling-path-sum-ii/) | Hard |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1463-cherry-pickup-ii](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
@@ -652,6 +653,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1446-consecutive-characters](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1446-consecutive-characters/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/pranshukaushal70-cmd/leetcode/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
